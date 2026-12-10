@@ -10,3 +10,4 @@
 - [ ] Phase 8: collection / save / share.
 - [ ] Phase 9: optional paint effects.
 Next owner: initial foundation assistant. Do not parallelize dependent interfaces before agreement.
+Phase 1 partial: schema, polygon helpers, hexagon and Voronoi fixtures, test source committed. Remaining: concave interior sample fallback, robust overlap/coverage validation, visual preview and browser review.

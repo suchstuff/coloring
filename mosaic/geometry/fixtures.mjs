@@ -1,0 +1,4 @@
+import {buildTiles} from './polygons.mjs';
+export function hexagons(cols=5,rows=5,r=24){const p=[];for(let q=0;q<cols;q++)for(let s=0;s<rows;s++){const x=r*1.5*q,y=r*Math.sqrt(3)*(s+q/2);p.push(Array.from({length:6},(_,i)=>[x+r*Math.cos(i*Math.PI/3),y+r*Math.sin(i*Math.PI/3)]))}return buildTiles(p)}
+function clip(p,a,b){const dx=b[0]-a[0],dy=b[1]-a[1],mx=(a[0]+b[0])/2,my=(a[1]+b[1])/2;const f=v=>(v[0]-mx)*dx+(v[1]-my)*dy;const out=[];for(let i=0;i<p.length;i++){const u=p[i],v=p[(i+1)%p.length],fu=f(u),fv=f(v);if(fu<=0)out.push(u);if((fu<=0)!==(fv<=0)){const t=fu/(fu-fv);out.push([u[0]+t*(v[0]-u[0]),u[1]+t*(v[1]-u[1])])}}return out}
+export function irregular(){const seeds=[[18,20],[57,13],[101,30],[145,15],[180,42],[30,67],[75,55],[120,78],[165,91],[12,112],[55,128],[98,113],[139,145],[187,137],[28,174],[83,181],[130,190],[175,180]];return buildTiles(seeds.map((a,i)=>seeds.reduce((p,b,j)=>i===j?p:clip(p,a,b),[[0,0],[200,0],[200,200],[0,200]])))}

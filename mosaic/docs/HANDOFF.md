@@ -1,2 +1,3 @@
 # Handoff
 Phase 0 baseline docs. Existing prototype/butterfly_v08.html remains tutorial candidate; do not overwrite. Next: define shared level schema and pure mixing/geometry interfaces, then create attractive small fixtures. No V0.9 playable implementation yet. No browser tests performed. Verify docs commits and read open decisions before coding.
+Phase 1 partial update: read core/level-schema.md and geometry modules. Geometry assertions passed in JS isolate with a minimal assert shim; native Node runner and browser not tested. Concave tiles whose centroid is outside currently throw; implement interior sampling. Full overlap/coverage checks and SVG preview pending. No playable game yet.

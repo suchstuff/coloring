@@ -1,0 +1,3 @@
+import assert from 'node:assert/strict';import {hexagons,irregular} from '../geometry/fixtures.mjs';import {area,contains,sharedEdge} from '../geometry/polygons.mjs';
+for(const tiles of [hexagons(),irregular()]){for(const t of tiles){assert.ok(area(t.vertices)>0);assert.ok(contains(t.vertices,t.sample));for(const n of t.neighbors)assert.ok(tiles.find(x=>x.id===n).neighbors.includes(t.id))}}
+assert.equal(hexagons().length,25);assert.equal(irregular().length,18);assert.ok(Math.abs(irregular().reduce((s,t)=>s+area(t.vertices),0)-40000)<1e-6);assert.equal(sharedEdge([[0,0],[1,0],[1,1],[0,1]],[[1,1],[2,1],[2,2],[1,2]]),false);console.log('geometry tests passed');

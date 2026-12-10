@@ -1,0 +1,4 @@
+# Decisions
+Approved: preserve legacy; isolate mosaic; modular AI workflow; create colors rather than sort; pillars and fine multi-row paths; small enclosed-space bloom; target borders; valid wrong moves; geometry variety; beauty mandatory; square tutorial only; defer texture.
+Proposed, not approved as final algorithms: static ES modules/SVG; spatial projection weights; boundary-distance bloom; replay-based target generation; initial hexagonal and irregular artwork fixtures.
+Open: color space (RGB vs perceptual/pigment model), rounding, path width/membership, generated pillar activation, closure rules, bloom weights, overwrite precedence, difficulty metric, visual palette. Record decisions before changing contracts.

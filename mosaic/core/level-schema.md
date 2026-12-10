@@ -1,0 +1,2 @@
+# Level schema v0.1 (provisional)
+Coordinates are SVG units. Tile: {id, vertices:[[x,y],...], sample:[x,y], neighbors:[id,...]}. Vertices are ordered around a simple polygon, including concave shapes. Sample must lie inside tile. Neighbors share a positive-length edge, not just a point. Pillars, paths, targets and bloom regions are separate future fields. No geometry-specific assumptions in mixing. Fixtures are geometry tests, not playable levels.
